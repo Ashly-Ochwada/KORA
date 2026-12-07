@@ -1,0 +1,8 @@
+{
+  "name": "KORA — Global Multi-Vendor Marketplace",
+  "description": "Next-generation multi-vendor e-commerce marketplace featuring interactive 3D product previews, AI shopping concierge, M-Pesa and international checkout, and seller/admin portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
